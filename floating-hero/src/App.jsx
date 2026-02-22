@@ -9,11 +9,7 @@ import {
 
 function App() {
   return (
-    <div className="relative min-h-screen h-screen overflow-hidden">
-      {/* Background Blobs */}
-      {/* <div className="blob w-80 h-80 bg-blue-300 top-20 left-10"></div>
-      <div className="blob w-96 h-96 bg-indigo-300 bottom-10 right-10"></div> */}
-
+    <div className="relative min-h-screen h-screen overflow-hidden">  
       <div className="relative z-10 grid md:grid-cols-1 items-center px-8 md:px-30 min-h-screen">
         {/* LEFT SIDE TEXT */}
         <div className="mt-10 md:mt-20">
