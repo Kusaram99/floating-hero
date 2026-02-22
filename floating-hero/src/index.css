@@ -1,0 +1,22 @@
+@import "tailwindcss"; 
+
+/* Smooth theme transition */
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* Background color like design */
+body {
+  background: #f4f6fb;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Blur background blobs */
+.blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  opacity: 0.25;
+  z-index: 0;
+}
